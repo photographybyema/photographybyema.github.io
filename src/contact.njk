@@ -1,0 +1,29 @@
+---
+layout: simple.njk
+activeSlug: contact
+pageTitle: Contact
+metaDescription: Get in touch with Ema Ivanusa Heydenreich — Nature and Wildlife Photographer.
+---
+<h1>Contact</h1>
+
+<p>I'd love to hear from you! Whether you have a question about my work, would like to discuss a collaboration, or simply want to say hello — feel free to reach out using the form below.</p>
+
+<form id="contactForm" class="contact-form">
+  <div class="form-group">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required>
+  </div>
+  <div class="form-group">
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+  </div>
+  <div class="form-group">
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="6" required></textarea>
+  </div>
+  <button type="submit">Submit</button>
+</form>
+
+<div id="formSuccess" class="form-success" style="display:none;">
+  Thank you for your message! I will get back to you soon.
+</div>

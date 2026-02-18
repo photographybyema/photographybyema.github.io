@@ -1,0 +1,46 @@
+{
+  "name": "Ema Ivanusa Heydenreich [under construction]",
+  "title": "Ema Ivanusa Heydenreich Photography",
+  "tagline": "Nature & Wildlife Photographer",
+  "description": "Photography by Ema Ivanusa Heydenreich — Wildlife, Plants, and Nature.",
+  "copyright": "Ema Ivanusa Heydenreich. All Rights Reserved.",
+  "instagram": "https://instagram.com/",
+  "cloudinaryBase": "https://res.cloudinary.com/PLACEHOLDER/image/upload/v1/ema-photography",
+  "heroImage": "hero-bg.jpg",
+  "navigation": [
+    {
+      "type": "category",
+      "name": "Wildlife",
+      "slug": "wildlife",
+      "description": "Wildlife photography by Ema Ivanusa Heydenreich — Birds, Reptiles, and Mammals.",
+      "items": [
+        { "name": "Birds", "slug": "birds" },
+        { "name": "Reptiles", "slug": "reptiles" },
+        { "name": "Mammals", "slug": "mammals" }
+      ]
+    },
+    {
+      "type": "category",
+      "name": "Plants",
+      "slug": "plants",
+      "description": "Plant photography by Ema Ivanusa Heydenreich — Fern, Flowers, and more.",
+      "items": [
+        { "name": "Fern", "slug": "fern" },
+        { "name": "Flowers", "slug": "flowers" },
+        { "name": "Misc", "slug": "plants-misc" }
+      ]
+    },
+    {
+      "type": "category",
+      "name": "Nature",
+      "slug": "nature",
+      "description": "Nature photography by Ema Ivanusa Heydenreich — Landscapes and Detail.",
+      "items": [
+        { "name": "Landscapes", "slug": "landscapes" },
+        { "name": "Detail", "slug": "detail" }
+      ]
+    },
+    { "type": "page", "name": "About", "slug": "about" },
+    { "type": "page", "name": "Contact", "slug": "contact" }
+  ]
+}

@@ -1,0 +1,104 @@
+{# ────────────────────────────────────────────────────
+   Shared navigation — desktop sidebar + mobile drawer.
+   Edit site.json to add/remove categories and pages.
+   ──────────────────────────────────────────────────── #}
+
+{% set igSvg %}<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="social-icon" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.17.054 1.97.24 2.43.403a4.088 4.088 0 011.47.958c.453.453.78.898.958 1.47.163.46.349 1.26.404 2.43.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.055 1.17-.241 1.97-.404 2.43a4.088 4.088 0 01-.958 1.47 4.088 4.088 0 01-1.47.958c-.46.163-1.26.349-2.43.404-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.17-.055-1.97-.241-2.43-.404a4.088 4.088 0 01-1.47-.958 4.088 4.088 0 01-.958-1.47c-.163-.46-.349-1.26-.404-2.43C2.175 15.584 2.163 15.204 2.163 12s.012-3.584.07-4.85c.055-1.17.241-1.97.404-2.43a4.088 4.088 0 01.958-1.47 4.088 4.088 0 011.47-.958c.46-.163 1.26-.349 2.43-.404C8.416 2.175 8.796 2.163 12 2.163zM12 0C8.741 0 8.333.014 7.053.072 5.775.13 4.902.333 4.14.63a5.876 5.876 0 00-2.126 1.384A5.876 5.876 0 00.63 4.14C.333 4.902.13 5.775.072 7.053.014 8.333 0 8.741 0 12s.014 3.667.072 4.947c.058 1.278.261 2.151.558 2.913a5.876 5.876 0 001.384 2.126 5.876 5.876 0 002.126 1.384c.762.297 1.635.5 2.913.558C8.333 23.986 8.741 24 12 24s3.667-.014 4.947-.072c1.278-.058 2.151-.261 2.913-.558a5.876 5.876 0 002.126-1.384 5.876 5.876 0 001.384-2.126c.297-.762.5-1.635.558-2.913.058-1.28.072-1.688.072-4.947s-.014-3.667-.072-4.947c-.058-1.278-.261-2.151-.558-2.913a5.876 5.876 0 00-1.384-2.126A5.876 5.876 0 0019.86.63C19.098.333 18.225.13 16.947.072 15.667.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 11-2.88 0 1.44 1.44 0 012.88 0z"/></svg>{% endset %}
+
+<div id="mobileNavFader" class="mobile-nav-fader hide-for-large"></div>
+
+<header class="nav-wrapper">
+  <button data-toggle-nav class="hide-for-large button-mobile-toggler">
+    <svg class="icon-reorder" width="20" height="14" viewBox="0 0 20 14" xmlns="http://www.w3.org/2000/svg"><path d="M0 1.25C0 .56.556 0 1.25 0h17.5C19.44 0 20 .555 20 1.25c0 .69-.556 1.25-1.25 1.25H1.25C.56 2.5 0 1.945 0 1.25zm0 11.5c0-.69.556-1.25 1.25-1.25h17.5c.69 0 1.25.555 1.25 1.25 0 .69-.556 1.25-1.25 1.25H1.25C.56 14 0 13.445 0 12.75zM0 7c0-.69.556-1.25 1.25-1.25h17.5c.69 0 1.25.555 1.25 1.25 0 .69-.556 1.25-1.25 1.25H1.25C.56 8.25 0 7.695 0 7z" fill-rule="evenodd"/></svg>
+    <svg class="icon-remove" version="1.0" xmlns="http://www.w3.org/2000/svg" width="20" height="16" viewBox="0 0 16 16" preserveAspectRatio="xMidYMid meet"><g transform="translate(0,16) scale(0.1,-0.1)" fill="#6A6A6A" stroke="none"><path d="M12 148 c-9 -12 -6 -20 17 -42 l29 -28 -31 -28 c-26 -23 -30 -31 -20 -41 10 -10 19 -7 43 16 l30 29 30 -29 c24 -23 33 -26 43 -16 10 10 6 18 -20 41 l-31 28 29 28 c23 22 26 30 17 42 -10 12 -17 9 -40 -17 l-28 -31 -28 31 c-23 26 -30 29 -40 17z"/></g></svg>
+  </button>
+
+  <div class="wrapper">
+    <div class="order-title">
+      <h1><a href="index.html" class="logo text">{{ site.name }}</a></h1>
+    </div>
+
+    <div class="pre_text hide-for-small">{{ site.tagline }}</div>
+
+    {# ── Desktop menu ── #}
+    <div class="menu-items-wrap hide-for-small">
+      <nav id="menu">
+        <ul>
+          {% for entry in site.navigation %}
+            {% if entry.type == "category" %}
+              <li class="category{% if activeCategory == entry.slug or activeSlug == entry.slug %} open{% endif %}">
+                <a href="{{ entry.slug }}.html"><span>{{ entry.name }}</span></a><span class="cat-toggle" aria-label="Toggle {{ entry.name }} submenu"><span class="cat-icon">+</span></span>
+                <ul>
+                  {% for item in entry.items %}
+                    <li class="item{% if activeSlug == item.slug %} selected{% endif %}">
+                      <a href="{{ item.slug }}.html">{{ item.name }}</a>
+                    </li>
+                  {% endfor %}
+                </ul>
+              </li>
+            {% elif entry.type == "page" %}
+              <li class="item{% if activeSlug == entry.slug %} selected{% endif %}">
+                <a href="{{ entry.slug }}.html">{{ entry.name }}</a>
+              </li>
+            {% endif %}
+          {% endfor %}
+        </ul>
+      </nav>
+
+      <div class="nav-bottom">
+        {% if site.instagram %}
+        <div class="social_icons">
+          <ul>
+            <li>
+              <a href="{{ site.instagram }}" target="_blank" rel="noopener">{{ igSvg | safe }}</a>
+            </li>
+          </ul>
+        </div>
+        {% endif %}
+        <div class="post_text">&copy; {{ site.copyright }}</div>
+      </div>
+    </div>
+
+    {# ── Mobile drawer ── #}
+    <div data-mobile-nav class="mobile-nav hide-for-large">
+      <div class="order-title order-title-mobile">
+        <h1><a href="index.html" class="logo text">{{ site.name }}</a></h1>
+      </div>
+      <div class="pre_text">{{ site.tagline }}</div>
+      <div class="mobile-items-wrap">
+        <nav id="menu">
+          <ul>
+            {% for entry in site.navigation %}
+              {% if entry.type == "category" %}
+                <li class="mobile-category{% if activeCategory == entry.slug or activeSlug == entry.slug %} open{% endif %}">
+                  <a href="{{ entry.slug }}.html"><span>{{ entry.name }}</span></a><span class="cat-toggle" aria-label="Toggle {{ entry.name }} submenu"><span class="cat-icon">+</span></span>
+                  <ul>
+                    {% for item in entry.items %}
+                      <li class="mobile-item{% if activeSlug == item.slug %} selected{% endif %}">
+                        <a href="{{ item.slug }}.html">{{ item.name }}</a>
+                      </li>
+                    {% endfor %}
+                  </ul>
+                </li>
+              {% elif entry.type == "page" %}
+                <li class="mobile-item{% if activeSlug == entry.slug %} selected{% endif %}">
+                  <a href="{{ entry.slug }}.html">{{ entry.name }}</a>
+                </li>
+              {% endif %}
+            {% endfor %}
+          </ul>
+        </nav>
+        <div class="mobile-nav-bottom">
+          {% if site.instagram %}
+          <div class="social_icons">
+            <ul>
+              <li><a href="{{ site.instagram }}" target="_blank" rel="noopener">{{ igSvg | safe }}</a></li>
+            </ul>
+          </div>
+          {% endif %}
+          <div class="post_text">&copy; {{ site.copyright }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,39 @@
+{%- set g = galleries[galleryKey] -%}
+{%- set activeCategory = g.category -%}
+{%- set activeSlug = galleryKey -%}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ g.title }} — {{ site.title }}</title>
+  <meta name="description" content="{{ g.title }} photography by {{ site.name }}.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Work+Sans:wght@300;400&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="gallery">
+
+{% include "nav.njk" %}
+
+<div id="content" style="display:none;">
+  <h1 class="gallery-title">{{ g.title }}</h1>
+  <div class="assets-container squared clearfix">
+    {% for img in g.images %}
+    <div class="asset asset-image">
+      <a href="{{ site.cloudinaryBase }}/{{ img.src }}" data-fancybox="gallery" data-caption="{{ img.caption }}">
+        <img class="lazyload"
+             data-src="{{ site.cloudinaryBase }}/{{ img.src }}"
+             src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+             alt="{{ img.alt }}">
+      </a>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

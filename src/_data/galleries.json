@@ -1,0 +1,106 @@
+{
+  "birds": {
+    "title": "Birds",
+    "category": "wildlife",
+    "cover": "wildlife/birds/birds-cover.jpg",
+    "images": [
+      { "src": "wildlife/birds/bird-1.jpg", "alt": "Birds 1", "caption": "Birds — Photo 1" },
+      { "src": "wildlife/birds/bird-2.jpg", "alt": "Birds 2", "caption": "Birds — Photo 2" },
+      { "src": "wildlife/birds/bird-3.jpg", "alt": "Birds 3", "caption": "Birds — Photo 3" },
+      { "src": "wildlife/birds/bird-4.jpg", "alt": "Birds 4", "caption": "Birds — Photo 4" },
+      { "src": "wildlife/birds/bird-5.jpg", "alt": "Birds 5", "caption": "Birds — Photo 5" },
+      { "src": "wildlife/birds/bird-6.jpg", "alt": "Birds 6", "caption": "Birds — Photo 6" }
+    ]
+  },
+  "reptiles": {
+    "title": "Reptiles",
+    "category": "wildlife",
+    "cover": "wildlife/reptiles/reptiles-cover.jpg",
+    "images": [
+      { "src": "wildlife/reptiles/reptile-1.jpg", "alt": "Reptiles 1", "caption": "Reptiles — Photo 1" },
+      { "src": "wildlife/reptiles/reptile-2.jpg", "alt": "Reptiles 2", "caption": "Reptiles — Photo 2" },
+      { "src": "wildlife/reptiles/reptile-3.jpg", "alt": "Reptiles 3", "caption": "Reptiles — Photo 3" },
+      { "src": "wildlife/reptiles/reptile-4.jpg", "alt": "Reptiles 4", "caption": "Reptiles — Photo 4" },
+      { "src": "wildlife/reptiles/reptile-5.jpg", "alt": "Reptiles 5", "caption": "Reptiles — Photo 5" },
+      { "src": "wildlife/reptiles/reptile-6.jpg", "alt": "Reptiles 6", "caption": "Reptiles — Photo 6" }
+    ]
+  },
+  "mammals": {
+    "title": "Mammals",
+    "category": "wildlife",
+    "cover": "wildlife/mammals/mammals-cover.jpg",
+    "images": [
+      { "src": "wildlife/mammals/mammal-1.jpg", "alt": "Mammals 1", "caption": "Mammals — Photo 1" },
+      { "src": "wildlife/mammals/mammal-2.jpg", "alt": "Mammals 2", "caption": "Mammals — Photo 2" },
+      { "src": "wildlife/mammals/mammal-3.jpg", "alt": "Mammals 3", "caption": "Mammals — Photo 3" },
+      { "src": "wildlife/mammals/mammal-4.jpg", "alt": "Mammals 4", "caption": "Mammals — Photo 4" },
+      { "src": "wildlife/mammals/mammal-5.jpg", "alt": "Mammals 5", "caption": "Mammals — Photo 5" },
+      { "src": "wildlife/mammals/mammal-6.jpg", "alt": "Mammals 6", "caption": "Mammals — Photo 6" }
+    ]
+  },
+  "fern": {
+    "title": "Fern",
+    "category": "plants",
+    "cover": "plants/fern/fern-cover.jpg",
+    "images": [
+      { "src": "plants/fern/fern-1.jpg", "alt": "Fern 1", "caption": "Fern — Photo 1" },
+      { "src": "plants/fern/fern-2.jpg", "alt": "Fern 2", "caption": "Fern — Photo 2" },
+      { "src": "plants/fern/fern-3.jpg", "alt": "Fern 3", "caption": "Fern — Photo 3" },
+      { "src": "plants/fern/fern-4.jpg", "alt": "Fern 4", "caption": "Fern — Photo 4" },
+      { "src": "plants/fern/fern-5.jpg", "alt": "Fern 5", "caption": "Fern — Photo 5" },
+      { "src": "plants/fern/fern-6.jpg", "alt": "Fern 6", "caption": "Fern — Photo 6" }
+    ]
+  },
+  "flowers": {
+    "title": "Flowers",
+    "category": "plants",
+    "cover": "plants/flowers/flowers-cover.jpg",
+    "images": [
+      { "src": "plants/flowers/flower-1.jpg", "alt": "Flowers 1", "caption": "Flowers — Photo 1" },
+      { "src": "plants/flowers/flower-2.jpg", "alt": "Flowers 2", "caption": "Flowers — Photo 2" },
+      { "src": "plants/flowers/flower-3.jpg", "alt": "Flowers 3", "caption": "Flowers — Photo 3" },
+      { "src": "plants/flowers/flower-4.jpg", "alt": "Flowers 4", "caption": "Flowers — Photo 4" },
+      { "src": "plants/flowers/flower-5.jpg", "alt": "Flowers 5", "caption": "Flowers — Photo 5" },
+      { "src": "plants/flowers/flower-6.jpg", "alt": "Flowers 6", "caption": "Flowers — Photo 6" }
+    ]
+  },
+  "plants-misc": {
+    "title": "Misc",
+    "category": "plants",
+    "cover": "plants/misc/misc-cover.jpg",
+    "images": [
+      { "src": "plants/misc/misc-1.jpg", "alt": "Misc 1", "caption": "Misc — Photo 1" },
+      { "src": "plants/misc/misc-2.jpg", "alt": "Misc 2", "caption": "Misc — Photo 2" },
+      { "src": "plants/misc/misc-3.jpg", "alt": "Misc 3", "caption": "Misc — Photo 3" },
+      { "src": "plants/misc/misc-4.jpg", "alt": "Misc 4", "caption": "Misc — Photo 4" },
+      { "src": "plants/misc/misc-5.jpg", "alt": "Misc 5", "caption": "Misc — Photo 5" },
+      { "src": "plants/misc/misc-6.jpg", "alt": "Misc 6", "caption": "Misc — Photo 6" }
+    ]
+  },
+  "landscapes": {
+    "title": "Landscapes",
+    "category": "nature",
+    "cover": "nature/landscapes/landscapes-cover.jpg",
+    "images": [
+      { "src": "nature/landscapes/landscape-1.jpg", "alt": "Landscapes 1", "caption": "Landscapes — Photo 1" },
+      { "src": "nature/landscapes/landscape-2.jpg", "alt": "Landscapes 2", "caption": "Landscapes — Photo 2" },
+      { "src": "nature/landscapes/landscape-3.jpg", "alt": "Landscapes 3", "caption": "Landscapes — Photo 3" },
+      { "src": "nature/landscapes/landscape-4.jpg", "alt": "Landscapes 4", "caption": "Landscapes — Photo 4" },
+      { "src": "nature/landscapes/landscape-5.jpg", "alt": "Landscapes 5", "caption": "Landscapes — Photo 5" },
+      { "src": "nature/landscapes/landscape-6.jpg", "alt": "Landscapes 6", "caption": "Landscapes — Photo 6" }
+    ]
+  },
+  "detail": {
+    "title": "Detail",
+    "category": "nature",
+    "cover": "nature/detail/detail-cover.jpg",
+    "images": [
+      { "src": "nature/detail/detail-1.jpg", "alt": "Detail 1", "caption": "Detail — Photo 1" },
+      { "src": "nature/detail/detail-2.jpg", "alt": "Detail 2", "caption": "Detail — Photo 2" },
+      { "src": "nature/detail/detail-3.jpg", "alt": "Detail 3", "caption": "Detail — Photo 3" },
+      { "src": "nature/detail/detail-4.jpg", "alt": "Detail 4", "caption": "Detail — Photo 4" },
+      { "src": "nature/detail/detail-5.jpg", "alt": "Detail 5", "caption": "Detail — Photo 5" },
+      { "src": "nature/detail/detail-6.jpg", "alt": "Detail 6", "caption": "Detail — Photo 6" }
+    ]
+  }
+}

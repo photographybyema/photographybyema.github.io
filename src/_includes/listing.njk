@@ -1,0 +1,41 @@
+{%- set activeCategory = listingSlug -%}
+{%- set activeSlug = listingSlug -%}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ pageTitle }} — {{ site.title }}</title>
+  <meta name="description" content="{{ metaDescription | default(site.description) }}">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Work+Sans:wght@300;400&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="listing">
+
+{% include "nav.njk" %}
+
+<div id="content" style="display:none;">
+  <div class="listing-container">
+    {% for entry in site.navigation %}
+      {% if entry.slug == listingSlug and entry.items %}
+        {% for item in entry.items %}
+          {%- set g = galleries[item.slug] -%}
+          <div class="listing-item">
+            <a href="{{ item.slug }}.html">
+              <div class="image-wrap">
+                <img src="{{ site.cloudinaryBase }}/{{ g.cover }}" alt="{{ item.name }}">
+                <div class="listing-overlay"></div>
+              </div>
+              <div class="caption">{{ item.name }}</div>
+            </a>
+          </div>
+        {% endfor %}
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

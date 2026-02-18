@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Work+Sans:wght@300;400&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <style>body.title-body { overflow: hidden; }</style>
+</head>
+<body class="title-body">
+
+  <div class="title-page">
+    <div class="bg" style="background-image: url('{{ site.cloudinaryBase }}/{{ site.heroImage }}'); background-color: #3a3a3a;"></div>
+    <div class="overlay"></div>
+    <div class="title-text">
+      <a href="{{ entryLink | default('wildlife.html') }}">{{ site.name }}</a>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
