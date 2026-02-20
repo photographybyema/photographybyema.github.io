@@ -5,8 +5,8 @@
   "description": "Photography by Ema Ivanusa Heydenreich — Wildlife, Plants, and Nature.",
   "copyright": "Ema Ivanusa Heydenreich. All Rights Reserved.",
   "instagram": "https://instagram.com/",
-  "cloudinaryBase": "https://res.cloudinary.com/PLACEHOLDER/image/upload/v1/ema-photography",
-  "heroImage": "hero-bg.jpg",
+  "cloudinaryBase": "https://res.cloudinary.com/dhln2oibe/image/upload/",
+  "heroImage": "v1771557556/6S5A2534_w5rwbl.jpg",
   "navigation": [
     {
       "type": "category",
@@ -16,7 +16,8 @@
       "items": [
         { "name": "Birds", "slug": "birds" },
         { "name": "Reptiles", "slug": "reptiles" },
-        { "name": "Mammals", "slug": "mammals" }
+        { "name": "Mammals", "slug": "mammals" },
+        { "name": "Insects", "slug": "insects" }
       ]
     },
     {

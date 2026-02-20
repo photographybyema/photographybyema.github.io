@@ -2,10 +2,10 @@
   "birds": {
     "title": "Birds",
     "category": "wildlife",
-    "cover": "wildlife/birds/birds-cover.jpg",
+    "cover": "v1771560903/cormoran_pvetx0.jpg",
     "images": [
-      { "src": "wildlife/birds/bird-1.jpg", "alt": "Birds 1", "caption": "Birds — Photo 1" },
-      { "src": "wildlife/birds/bird-2.jpg", "alt": "Birds 2", "caption": "Birds — Photo 2" },
+      { "src": "v1771560903/cormoran_pvetx0.jpg", "alt": "Cormoran", "caption": "A Cormoran in Santa Cruz" },
+      { "src": "v1771559440/6S5A5538_mh68wx.jpg", "alt": "Finches", "caption": "Two Finches in a Tree" },
       { "src": "wildlife/birds/bird-3.jpg", "alt": "Birds 3", "caption": "Birds — Photo 3" },
       { "src": "wildlife/birds/bird-4.jpg", "alt": "Birds 4", "caption": "Birds — Photo 4" },
       { "src": "wildlife/birds/bird-5.jpg", "alt": "Birds 5", "caption": "Birds — Photo 5" },
@@ -15,11 +15,11 @@
   "reptiles": {
     "title": "Reptiles",
     "category": "wildlife",
-    "cover": "wildlife/reptiles/reptiles-cover.jpg",
+    "cover": "v1771560348/lizard_q6xbmk.jpg",
     "images": [
-      { "src": "wildlife/reptiles/reptile-1.jpg", "alt": "Reptiles 1", "caption": "Reptiles — Photo 1" },
-      { "src": "wildlife/reptiles/reptile-2.jpg", "alt": "Reptiles 2", "caption": "Reptiles — Photo 2" },
-      { "src": "wildlife/reptiles/reptile-3.jpg", "alt": "Reptiles 3", "caption": "Reptiles — Photo 3" },
+      { "src": "v1771560348/lizard_q6xbmk.jpg", "alt": "Lizard", "caption": "Juvenile Green Lizard" },
+      { "src": "v1771560020/iguana1_smivlo.jpg", "alt": "Iguana", "caption": "Iguana hiding behind a branch" },
+      { "src": "v1771559977/iguana2_a53ouw.jpg", "alt": "Iguana 2", "caption": "Iguana climbing a tree" },
       { "src": "wildlife/reptiles/reptile-4.jpg", "alt": "Reptiles 4", "caption": "Reptiles — Photo 4" },
       { "src": "wildlife/reptiles/reptile-5.jpg", "alt": "Reptiles 5", "caption": "Reptiles — Photo 5" },
       { "src": "wildlife/reptiles/reptile-6.jpg", "alt": "Reptiles 6", "caption": "Reptiles — Photo 6" }
@@ -36,6 +36,15 @@
       { "src": "wildlife/mammals/mammal-4.jpg", "alt": "Mammals 4", "caption": "Mammals — Photo 4" },
       { "src": "wildlife/mammals/mammal-5.jpg", "alt": "Mammals 5", "caption": "Mammals — Photo 5" },
       { "src": "wildlife/mammals/mammal-6.jpg", "alt": "Mammals 6", "caption": "Mammals — Photo 6" }
+    ]
+  },
+  "insects": {
+    "title": "Insects",
+    "category": "wildlife",
+    "cover": "v1771560214/dragonfly_wqkgon.jpg",
+    "images": [
+      { "src": "v1771560214/dragonfly_wqkgon.jpg", "alt": "Dragonfly", "caption": "Green dragonfly on a stick" },
+      { "src": "v1771561553/dragonfly1_fwrkku.jpg", "alt": "Dragonfly", "caption": "Dragonfly frontal" }
     ]
   },
   "fern": {
@@ -80,9 +89,9 @@
   "landscapes": {
     "title": "Landscapes",
     "category": "nature",
-    "cover": "nature/landscapes/landscapes-cover.jpg",
+    "cover": "v1771558380/6S5A0242_u1xnnt.jpg",
     "images": [
-      { "src": "nature/landscapes/landscape-1.jpg", "alt": "Landscapes 1", "caption": "Landscapes — Photo 1" },
+      { "src": "v1771558380/6S5A0242_u1xnnt.jpg", "alt": "Dog Beach", "caption": "Evening mood at the Dog Beach in Santa Cruz" },
       { "src": "nature/landscapes/landscape-2.jpg", "alt": "Landscapes 2", "caption": "Landscapes — Photo 2" },
       { "src": "nature/landscapes/landscape-3.jpg", "alt": "Landscapes 3", "caption": "Landscapes — Photo 3" },
       { "src": "nature/landscapes/landscape-4.jpg", "alt": "Landscapes 4", "caption": "Landscapes — Photo 4" },
